@@ -265,37 +265,51 @@ footer {
 }
 
 /* Responsividade */
+
+
+/* RESPONSIVIDADE */
 @media (max-width: 768px) {
-  header,
-  nav {
-    flex-direction: column;
-  }
 
-  header {
-    gap: 12px;
-    padding: 16px;
-  }
+    /* Cabeçalho */
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
 
-  nav {
-    align-items: center;
-    gap: 8px;
-  }
+    /* Menu */
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
 
-  .hero {
-    padding: 48px 16px;
-  }
+    /* Banner */
+    .Hero {
+        padding: 40px 15px;
+    }
 
-  .hero h1 {
-    font-size: 2rem;
-  }
+    .Hero h1 {
+        font-size: 1.8rem;
+    }
 
-  .noticias,
-  .contato {
-    padding: 24px 16px;
-  }
+    /* Notícias */
+    .noticia {
+        padding: 25px 15px;
+    }
 
-  th,
-  td {
-    padding: 8px;
-  }
+    .grade {
+        padding: 20px 15px;
+        grid-template-columns: 1fr;
+    }
+
+    /* Página de contato */
+    .contato {
+        padding: 25px 15px;
+    }
+
+    /* Rodapé */
+    footer {
+        padding: 15px;
+    }
 }
