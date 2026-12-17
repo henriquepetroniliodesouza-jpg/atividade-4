@@ -13,10 +13,7 @@ body {
 }
 
 
-img {
-  max-width: 100%;
-  height: auto;
-}
+
 
 
 /* Cabeçalho com Flexbox */
@@ -44,129 +41,200 @@ header nav a {
  
 }
 
-
-.Hero {
-  background-color: #1e3a8a;
-  color: #ffffff;
-  padding: 80px 20px;
-  text-align: center;
-}
-
-
-
-
-
-
 /* Banner */
-.hero {
+.Hero {
   padding: 80px 20px;
   text-align: center;
   color: #ffffff;
-  background: linear-gradient(135deg, #1e3a8a, #6d28d9);
+  background: linear-gradient(135deg, #1e3a8a, #5091e7);
 }
 
-.hero h1 {
+.Hero h1 {
   font-size: 2.8rem;
   line-height: 1.2;
   margin-bottom: 16px;
 }
 
-.hero p {
+.Hero p {
   margin-bottom: 24px;
 }
 
-.botao,
-button {
-  display: inline-block;
+.Hero button {
   padding: 12px 24px;
+  color: #ffffff;
+  background-color: #50b3f5;
   border: none;
   border-radius: 6px;
-  font: inherit;
-  font-weight: bold;
-  text-decoration: none;
   cursor: pointer;
+  text-decoration: none;
+  font-size: 20px;
 }
 
-.botao {
-  background-color: #ffffff;
-  color: #1e3a8a;
+
+.Hero button a {
+  color: #ffffff;
+  text-decoration: none;
 }
+
+
+
 
 /* Notícias com CSS Grid */
-.noticias,
-.contato {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 40px 20px;
-}
 
-h2 {
-  margin-bottom: 20px;
-}
+
+
 
 .grade {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 20px;
+  padding: 40px 20px;
+  
+  margin: 0, auto;
+  background: linear-gradient(135deg, #1e3a8a, #5091e7);
 }
 
-.card {
-  padding: 16px;
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
+
+
+h3 {
+    text-align: center;
+     background-color: #388eff;
+     padding: 5px;
+     font-size: 30px;
+     color: white;
+     background: linear-gradient(135deg, #1e3a8a, #5091e7);
+    
+}
+
+
+
+
+.noticia {
+  background-color: #47bbe9;
   border-radius: 8px;
+  padding: 30px 20px;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+
 }
 
-.card img {
-  display: block;
-  width: 100%;
-  border-radius: 6px;
+.noticia h4 {
   margin-bottom: 12px;
+  font-size: 22px;
+  color: rgb(0, 0, 0);
+
+
 }
 
-.card p {
+.noticia img {
+  border-radius: 8px;
+  max-width: 100%;
+  height: auto;
   margin-bottom: 12px;
+  
+
 }
 
-.card span {
-  display: inline-block;
-  padding: 4px 10px;
-  font-size: 0.8rem;
-  background-color: #dbeafe;
+.noticia p {
+  margin-bottom: 12px;
+  font-size: 19px;
+  color: rgb(0, 0, 0);
+  line-height: 1.4;
+}
+
+
+
+/* Tabela e formulario */
+
+main {
+  
+  background-color: #f8fafc;
+   border-radius: 15px;
+  padding: 30px;
+}
+
+
+
+main h2 {
+  margin-bottom: 24px;
+  font-size: 2rem;
   color: #1e3a8a;
-  border-radius: 20px;
+  text-align: center;
+  padding: 20px;
 }
 
-/* Tabela */
-.contato section {
-  margin-bottom: 40px;
-}
 
-table {
+main table {
   width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 40px;
+   width: 100%;
   border-collapse: collapse;
   background-color: #ffffff;
 }
+ 
 
-th,
-td {
+
+main table tr {
+  padding: 32px;
+  text-align: left;
+  border: 1px solid #e2e8f0;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+th, td {
+  background-color: #1e3a8a;
+  color: #ffffff;
   padding: 12px;
   text-align: left;
   border: 1px solid #e2e8f0;
 }
+  
 
-th {
-  background-color: #1e3a8a;
-  color: #ffffff;
-}
+
+
+
 
 /* Formulário */
+
+
+h4 {
+  margin-bottom: 16px;
+  font-size: 1.5rem;
+  color: #1e3a8a;
+  text-align: left
+}
 form {
   display: flex;
   flex-direction: column;
   gap: 8px;
   max-width: 500px;
+  padding: 20px;
 }
+
+
+form label {
+  margin-bottom: 4px;
+  font-weight: bold;
+  color: #1e3a8a;
+  font-size: 20px;
+}
+
+#mensagem {
+        /* Ocupa toda a largura do formulário (ou use ex: 400px) */
+  height: 150px;      /* Aumenta a altura da caixa */
+  padding: 10px;      /* Dá um respiro interno para o texto não colar na borda */
+  font-size: 16px;    /* Tamanho do texto digitado */
+  resize: vertical;   /* Permite que o usuário estique só para baixo, sem quebrar o layout */
+}
+
+
+
+
 
 input {
   width: 100%;
@@ -176,15 +244,21 @@ input {
   border-radius: 6px;
 }
 
-button {
-  margin-top: 12px;
+form button {
+  padding: 12px;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
   background-color: #1e3a8a;
   color: #ffffff;
 }
 
+
+
 /* Rodapé */
 footer {
-  padding: 20px;
+  padding: 40px;
   text-align: center;
   background-color: #0f172a;
   color: #f8fafc;
