@@ -12,39 +12,50 @@ body {
   line-height: 1.6;
 }
 
+
 img {
   max-width: 100%;
   height: auto;
 }
+
 
 /* Cabeçalho com Flexbox */
 header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px 40px;
+  padding: 40px 50px;
   background-color: #0f172a;
   color: #f8fafc;
 }
 
-.logo {
-  font-size: 1.5rem;
-  font-weight: bold;
-}
 
 nav {
   display: flex;
   gap: 20px;
 }
 
-nav a {
+header nav a {
+  margin-left: 20px;
   color: #f8fafc;
-  text-decoration: none;
+  font-size: 20px;
+  text-decoration: underline;
+
+ 
 }
 
-nav a:hover {
-  text-decoration: underline;
+
+.Hero {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  padding: 80px 20px;
+  text-align: center;
 }
+
+
+
+
+
 
 /* Banner */
 .hero {
